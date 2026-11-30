@@ -77,11 +77,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/bresciapedala.duckdns.org.ico",
     "slug": "dati-osm",
     "status": "down",
-    "uptime": "89.73%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "81.23%",
-    "uptimeMonth": "89.73%",
-    "uptimeYear": "89.73%",
+    "uptime": "89.35%",
+    "uptimeDay": "89.27%",
+    "uptimeWeek": "79.70%",
+    "uptimeMonth": "89.35%",
+    "uptimeYear": "89.35%",
     "time": 1593,
     "timeDay": 325,
     "timeWeek": 3597,
@@ -92,7 +92,7 @@
       "2026-11-05": 1354,
       "2026-11-27": 603,
       "2026-11-28": 1288,
-      "2026-11-30": 0
+      "2026-11-30": 154
     }
   },
   {
