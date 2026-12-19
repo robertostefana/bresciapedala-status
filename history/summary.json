@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 731,
     "timeDay": 521,
-    "timeWeek": 830,
+    "timeWeek": 905,
     "timeMonth": 621,
     "timeYear": 731,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 541,
     "timeDay": 460,
-    "timeWeek": 372,
+    "timeWeek": 379,
     "timeMonth": 613,
     "timeYear": 541,
     "dailyMinutesDown": {}
@@ -48,7 +48,7 @@
     "uptimeYear": "100.00%",
     "time": 480,
     "timeDay": 468,
-    "timeWeek": 374,
+    "timeWeek": 381,
     "timeMonth": 511,
     "timeYear": 480,
     "dailyMinutesDown": {}
@@ -66,7 +66,7 @@
     "uptimeYear": "100.00%",
     "time": 643,
     "timeDay": 595,
-    "timeWeek": 529,
+    "timeWeek": 539,
     "timeMonth": 613,
     "timeYear": 643,
     "dailyMinutesDown": {}
@@ -76,17 +76,17 @@
     "url": "https://bresciapedala.duckdns.org/api/status/overpass",
     "icon": "https://icons.duckduckgo.com/ip3/bresciapedala.duckdns.org.ico",
     "slug": "dati-osm",
-    "status": "down",
-    "uptime": "60.99%",
+    "status": "up",
+    "uptime": "60.39%",
     "uptimeDay": "9.44%",
     "uptimeWeek": "29.49%",
-    "uptimeMonth": "47.60%",
-    "uptimeYear": "60.99%",
-    "time": 2203,
-    "timeDay": 3775,
-    "timeWeek": 2585,
-    "timeMonth": 2918,
-    "timeYear": 2203,
+    "uptimeMonth": "46.14%",
+    "uptimeYear": "60.39%",
+    "time": 2231,
+    "timeDay": 3838,
+    "timeWeek": 2915,
+    "timeMonth": 2941,
+    "timeYear": 2231,
     "dailyMinutesDown": {
       "2026-11-06": 466,
       "2026-11-05": 1354,
@@ -110,7 +110,7 @@
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 937,
-      "2026-12-19": 129
+      "2026-12-19": 768
     }
   },
   {
@@ -126,7 +126,7 @@
     "uptimeYear": "100.00%",
     "time": 863,
     "timeDay": 640,
-    "timeWeek": 561,
+    "timeWeek": 572,
     "timeMonth": 880,
     "timeYear": 863,
     "dailyMinutesDown": {}
@@ -144,7 +144,7 @@
     "uptimeYear": "100.00%",
     "time": 406,
     "timeDay": 462,
-    "timeWeek": 365,
+    "timeWeek": 369,
     "timeMonth": 405,
     "timeYear": 406,
     "dailyMinutesDown": {}
@@ -162,7 +162,7 @@
     "uptimeYear": "100.00%",
     "time": 469,
     "timeDay": 460,
-    "timeWeek": 585,
+    "timeWeek": 627,
     "timeMonth": 515,
     "timeYear": 469,
     "dailyMinutesDown": {}
@@ -180,7 +180,7 @@
     "uptimeYear": "100.00%",
     "time": 430,
     "timeDay": 468,
-    "timeWeek": 387,
+    "timeWeek": 394,
     "timeMonth": 435,
     "timeYear": 430,
     "dailyMinutesDown": {}
