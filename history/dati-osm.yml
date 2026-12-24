@@ -1,7 +1,7 @@
 url: https://bresciapedala.duckdns.org/api/status/overpass
-status: down
-code: 503
-responseTime: 463
-lastUpdated: 2026-12-24T14:57:05.634Z
+status: up
+code: 200
+responseTime: 8063
+lastUpdated: 2026-12-24T20:32:15.132Z
 startTime: 2026-11-05T01:25:45.071Z
 generator: Upptime <https://github.com/upptime/upptime>
