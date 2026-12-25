@@ -76,17 +76,17 @@
     "url": "https://bresciapedala.duckdns.org/api/status/overpass",
     "icon": "https://icons.duckduckgo.com/ip3/bresciapedala.duckdns.org.ico",
     "slug": "dati-osm",
-    "status": "down",
-    "uptime": "56.95%",
-    "uptimeDay": "67.52%",
+    "status": "up",
+    "uptime": "56.59%",
+    "uptimeDay": "35.65%",
     "uptimeWeek": "25.69%",
-    "uptimeMonth": "33.06%",
-    "uptimeYear": "56.95%",
-    "time": 2276,
-    "timeDay": 3036,
-    "timeWeek": 2678,
-    "timeMonth": 3077,
-    "timeYear": 2276,
+    "uptimeMonth": "32.02%",
+    "uptimeYear": "56.59%",
+    "time": 2278,
+    "timeDay": 2927,
+    "timeWeek": 2663,
+    "timeMonth": 3064,
+    "timeYear": 2278,
     "dailyMinutesDown": {
       "2026-11-06": 466,
       "2026-11-05": 1354,
@@ -116,7 +116,7 @@
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-24": 458,
-      "2026-12-25": 132
+      "2026-12-25": 591
     }
   },
   {
